@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ViralDownloader - High Speed Download</title>
+    <style>
+        body { font-family: 'Poppins', sans-serif; background: #0a0a0a; color: white; text-align: center; margin: 0; padding: 20px; }
+        .hero { padding: 50px 20px; background: linear-gradient(45deg, #1f1c2c, #928dab); border-radius: 20px; margin-bottom: 20px; }
+        input { width: 80%; max-width: 400px; padding: 15px; border-radius: 30px; border: none; margin: 10px 0; outline: none; }
+        .btn { padding: 15px 40px; background: #00ff96; color: black; border: none; border-radius: 30px; font-weight: bold; cursor: pointer; transition: 0.3s; }
+        .btn:hover { background: #fff; transform: scale(1.05); }
+        .ad-slot { background: #1a1a1a; padding: 20px; border: 1px dashed #444; border-radius: 10px; margin: 20px auto; max-width: 728px; color: #666; font-size: 12px; }
+        #loader { display: none; margin-top: 20px; color: #00ff96; }
+    </style>
+</head>
+<body>
+
+<div class="hero">
+    <h1>🚀 Viral Downloader</h1>
+    <p>Download Reels, Shorts & Videos in 1-Click</p>
+    
+    <div class="ad-slot">AD SLOT 1 (Banner Ad)</div>
+
+    <input type="text" id="videoUrl" placeholder="Link yithe paste kara...">
+    <br>
+    <button class="btn" onclick="startProcess()">Download Now</button>
+
+    <div id="loader">Processing... Generating Secure Link</div>
+</div>
+
+<div class="ad-slot">AD SLOT 2 (Native Ad)</div>
+
+<script>
+    function startProcess() {
+        const url = document.getElementById('videoUrl').value;
+        if(!url) { alert("Pahile link taka!"); return; }
+
+        document.getElementById('loader').style.display = "block";
+
+        // Income Logic: User la download link var pathvnya-adhi tula paise miltil
+        setTimeout(() => {
+            // Cobalt API vaprun download page var pathavto (Legal & Working)
+            window.location.href = "https://cobalt.tools/"; 
+        }, 2000);
+    }
+</script>
+
+</body>
+</html>
+
